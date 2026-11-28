@@ -81,11 +81,11 @@ gaps outer 6
 default_border pixel 2
 default_floating_border pixel 2
 
-# Orange border for focused window
+# White border for windows
 for_window [class="com.mitchellh.ghostty"] border pixel 2
-client.focused          #FF8C00 #FF8C00 #ffffff #FF8C00 #FF8C00
-client.unfocused        #FF8C00 #FF8C00 #ffffff #FF8C00 #FF8C00
-client.focused_inactive #FF8C00 #FF8C00 #ffffff #FF8C00 #FF8C00
+client.focused          #ffffff #ffffff #000000 #ffffff #ffffff
+client.unfocused        #ffffff #ffffff #000000 #ffffff #ffffff
+client.focused_inactive #ffffff #ffffff #000000 #ffffff #ffffff
 
 # Wallpaper
 exec_always feh --bg-center ~/.dotfiles/.config/i3/solar.jpg

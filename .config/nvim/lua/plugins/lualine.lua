@@ -4,7 +4,20 @@ return {
     event = "VeryLazy",
     opts = {
       options = {
-        theme = "auto",
+        theme = (function()
+          local a = { fg = "#000000", bg = "#ffffff", gui = "bold" }
+          local b = { fg = "#ffffff", bg = "#2a2a2a" }
+          local c = { fg = "#d0d0d0", bg = "#111111" }
+          local mode = { a = a, b = b, c = c }
+          return {
+            normal = mode,
+            insert = { a = { fg = "#000000", bg = "#aaaaaa", gui = "bold" }, b = b, c = c },
+            visual = { a = { fg = "#000000", bg = "#888888", gui = "bold" }, b = b, c = c },
+            replace = { a = { fg = "#ffffff", bg = "#444444", gui = "bold" }, b = b, c = c },
+            command = mode,
+            inactive = { a = c, b = c, c = { fg = "#666666", bg = "#111111" } },
+          }
+        end)(),
         globalstatus = false,
 
         section_separators = { left = "", right = "" },

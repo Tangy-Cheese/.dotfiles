@@ -19,9 +19,9 @@ opt.expandtab = true
 -- No highlight on the actual line
 vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE" })
 
-vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "#39FF14", bold = true }) -- neon green
+vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "#ffffff", bold = true })
 
 -- Relative line numbers (less dominant)
 vim.api.nvim_set_hl(0, "LineNr", {
-  fg = "#F2E7C9",
+  fg = "#666666",
 })

@@ -4,7 +4,7 @@ function M.setup()
 
   -- bright border for window splits
   vim.api.nvim_set_hl(0, "WinSeparator", {
-    fg = "#00ff9c",
+    fg = "#ffffff",
     bold = true,
   })
 
