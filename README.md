@@ -23,8 +23,3 @@ git pull
 stow *
 ```
 
-todo conf:
-- ly
-- thunar 
-- fireshot
-
